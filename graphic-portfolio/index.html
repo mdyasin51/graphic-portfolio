@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graphic Designer — Portfolio</title>
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">GY</div>
+        <div>
+          <div style="font-weight:600">Your Name — Graphic Designer</div>
+          <div style="font-size:13px;color:#64748b">Branding · Editorial · Digital</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn-resume" href="/resume.pdf">Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div>
+          <h1>I design bold brands & clean visuals that tell memorable stories.</h1>
+          <p>I'm a graphic designer specializing in visual identity, editorial systems and campaign art. I blend strategy with craft to create work that connects.</p>
+
+          <div class="cta">
+            <a class="btn-primary" href="#portfolio">View Work</a>
+            <a class="btn-outline" href="#contact">Hire me</a>
+          </div>
+
+          <div style="margin-top:12px;color:#64748b;font-size:13px"><strong>Availability:</strong> Freelance / Full-time — open to new projects</div>
+        </div>
+
+        <div>
+          <img class="hero-img" src="https://images.unsplash.com/photo-1526318472351-c75fcf070ee1?w=1200&q=80&auto=format&fit=crop" alt="hero" />
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="portfolio" class="projects">
+        <h2 style="margin:0;font-size:20px">Selected Projects</h2>
+        <p style="color:#64748b;font-size:13px;margin-top:6px">A selection of recent work — click to view details.</p>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <article class="card" data-title="Brand Identity — Lumina Coffee" data-tags="Branding • Logo • Packaging" data-img="https://images.unsplash.com/photo-1526318472351-c75fcf070ee1?w=1200&q=80&auto=format&fit=crop" data-desc="Complete brand identity for a specialty coffee shop — logo, packaging and collateral.">
+            <img src="https://images.unsplash.com/photo-1526318472351-c75fcf070ee1?w=1200&q=80&auto=format&fit=crop" alt="Lumina Coffee" />
+            <div class="card-body">
+              <h4>Brand Identity — Lumina Coffee</h4>
+              <p>Branding • Logo • Packaging</p>
+            </div>
+          </article>
+
+          <article class="card" data-title="Editorial Design — Modern Times Mag" data-tags="Editorial • Print" data-img="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=80&auto=format&fit=crop" data-desc="A 24-page magazine layout focusing on minimal typography and clean grids.">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&q=80&auto=format&fit=crop" alt="Modern Times Mag" />
+            <div class="card-body">
+              <h4>Editorial Design — Modern Times Mag</h4>
+              <p>Editorial • Print</p>
+            </div>
+          </article>
+
+          <article class="card" data-title="Poster Series — Urban Beats" data-tags="Poster • Illustration" data-img="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=1200&q=80&auto=format&fit=crop" data-desc="Concert poster series combining bold type with custom illustrations.">
+            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?w=1200&q=80&auto=format&fit=crop" alt="Urban Beats" />
+            <div class="card-body">
+              <h4>Poster Series — Urban Beats</h4>
+              <p>Poster • Illustration</p>
+            </div>
+          </article>
+
+          <article class="card" data-title="Social Campaign — Clean City" data-tags="Digital • Campaign" data-img="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=1200&q=80&auto=format&fit=crop" data-desc="A social-media-first campaign using motion-ready assets and concise copy.">
+            <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=1200&q=80&auto=format&fit=crop" alt="Clean City" />
+            <div class="card-body">
+              <h4>Social Campaign — Clean City</h4>
+              <p>Digital • Campaign</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="about">
+        <div class="about-inner">
+          <div class="profile">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=800&q=80&auto=format&fit=crop" alt="profile" />
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px 0">About me</h3>
+            <p style="color:#475569;margin:0 0 10px 0">I’m a visual designer with X years of experience creating identities, editorial systems and marketing art. My process centers on research, concept-driven design and pixel-perfect execution.</p>
+
+            <ul>
+              <li><strong>Tools:</strong> Adobe Illustrator, Photoshop, InDesign, Figma</li>
+              <li><strong>Location:</strong> Dhaka, Bangladesh</li>
+              <li><strong>Specialties:</strong> Branding, Print, Digital Campaigns</li>
+              <li><strong>Languages:</strong> Bengali, English</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact">
+        <h3 style="margin:0">Let’s work together</h3>
+        <p style="color:#64748b;margin-top:6px">Project, contract or just a hello — send a quick note and I’ll reply within 48 hours.</p>
+
+        <form onsubmit="event.preventDefault(); window.location = 'mailto:your@email.com?subject=' + encodeURIComponent('New project from portfolio');">
+          <input required name="name" placeholder="Your name" />
+          <input required name="email" placeholder="Email" type="email" />
+          <input name="title" placeholder="Project title" />
+          <textarea required name="message" placeholder="Tell me about the project" rows="6"></textarea>
+          <button type="submit">Send message</button>
+        </form>
+
+        <div style="margin-top:12px;font-size:13px;color:#64748b">Or email me directly at <a href="mailto:your@email.com">your@email.com</a></div>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Your Name — Designed & coded by you.
+      </footer>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <div>
+          <h4 id="modalTitle" style="margin:0"></h4>
+          <div id="modalTags" style="color:#64748b;font-size:13px;margin-top:6px"></div>
+        </div>
+        <button id="modalClose" aria-label="Close" style="background:transparent;border:none;color:#475569;cursor:pointer">Close</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" src="" alt="project" />
+        <p id="modalDesc" style="margin-top:12px;color:#334155"></p>
+        <div style="margin-top:8px;color:#64748b;font-size:13px">Role: Designer • Tools: Adobe Suite • Year: 2025</div>
+      </div>
+    </div>
+  </div>
+  <script src="JS/script.js"></script>
+</body>
+</html>
